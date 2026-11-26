@@ -24,7 +24,6 @@ def representar_tutores(tutor):
         "telefone": tutor["telefone"]
     }
 
-
 @app.get("/listartutores")
 def listar_tutores():
     sql = "SELECT * FROM tutores"
